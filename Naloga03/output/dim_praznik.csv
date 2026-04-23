@@ -1,0 +1,19 @@
+﻿ID_Praznik,ime_praznika,tip_praznika,indeks_dneva,dataset
+1,New Year's Day,Federal,1,US Holidays
+2,"Martin Luther King, Jr. Day",Federal,18,US Holidays
+3,Valentine’s Day,Cultural,45,US Holidays
+4,Washington's Birthday,Federal,49,US Holidays
+5,Western Easter,Religious,98,US Holidays
+6,Eastern Easter,Religious,110,US Holidays
+7,Memorial Day,Federal,148,US Holidays
+8,Juneteenth,Commemorative,170,US Holidays
+9,4th of July,Federal,185,US Holidays
+10,Labor Day Weekend,Federal,246,US Holidays
+11,Labor Day,Federal,248,US Holidays
+12,Columbus Day,Federal,284,US Holidays
+13,Veterans Day,Federal,315,US Holidays
+14,Thanksgiving Eve,Cultural,328,US Holidays
+15,Thanksgiving Day,Cultural,329,US Holidays
+16,Christmas Eve,Religious,358,US Holidays
+17,Christmas Day,Religious,359,US Holidays
+18,New Year’s Eve,Cultural,365,US Holidays

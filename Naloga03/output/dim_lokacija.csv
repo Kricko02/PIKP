@@ -1,0 +1,100 @@
+﻿ID_Lokacija,drzava,regija,tip_naselja,gdp_vrednost,dataset
+1,Switzerland,,Unknown,103998.19,Online Retail
+2,Singapore,,Unknown,90674.07,Diversified Ecommerce
+3,Norway,,Unknown,86785.43,Online Retail
+4,Iceland,,Unknown,86040.53,Online Retail
+5,USA,Arizona,Urban,84534.04,Diversified Ecommerce
+6,USA,New York,Urban,84534.04,Diversified Ecommerce
+7,USA,California,Urban,84534.04,Diversified Ecommerce
+8,USA,Texas,Urban,84534.04,Diversified Ecommerce
+9,USA,Illinois,Urban,84534.04,Diversified Ecommerce
+10,Denmark,,Unknown,71026.48,Online Retail
+11,Netherlands,,Unknown,67520.42,Online Retail
+12,Australia,New South Wales,Urban,64603.99,Diversified Ecommerce
+13,Australia,,Unknown,64603.99,Online Retail
+14,Austria,,Unknown,58268.88,Online Retail
+15,Sweden,,Unknown,57117.49,Online Retail
+16,Belgium,,Unknown,56614.57,Online Retail
+17,Germany,,Unknown,56103.73,Online Retail
+18,Germany,Berlin,Urban,56103.73,Diversified Ecommerce
+19,Canada,,Unknown,54340.35,Online Retail
+20,Canada,Ontario,Urban,54340.35,Diversified Ecommerce
+21,Israel,,Unknown,54176.68,Online Retail
+22,Hong Kong,,Unknown,54074.69,Online Retail
+23,United Kingdom,,Unknown,53246.37,Online Retail
+24,UK,"London, City of",Urban,53246.37,Diversified Ecommerce
+25,Finland,,Unknown,53149.77,Online Retail
+26,United Arab Emirates,,Unknown,50273.51,Online Retail
+27,UAE,Dubayy,Urban,50273.51,Diversified Ecommerce
+28,France,Île-de-France,Urban,46103.08,Diversified Ecommerce
+29,France,,Unknown,46103.08,Online Retail
+30,Malta,,Unknown,43898.58,Online Retail
+31,Italy,,Unknown,40385.34,Online Retail
+32,Cyprus,,Unknown,38674.29,Online Retail
+33,Spain,,Unknown,35326.77,Online Retail
+34,Saudi Arabia,,Unknown,35121.66,Online Retail
+35,Japan,Tōkyō,Urban,32487.08,Diversified Ecommerce
+36,Japan,,Unknown,32487.08,Online Retail
+37,Bahrain,,Unknown,29653.57,Online Retail
+38,Lithuania,,Unknown,29384.02,Online Retail
+39,Portugal,,Unknown,29292.24,Online Retail
+40,Poland,,Unknown,25103.57,Online Retail
+41,Greece,,Unknown,24626.15,Online Retail
+42,Brazil,,Unknown,10310.55,Online Retail
+43,South Africa,Western Cape,Urban,6267.19,Diversified Ecommerce
+44,India,Tamil Nadu,Rural,2694.74,Amazon Sale Report
+45,India,Gujarat,Urban,2694.74,Amazon Sale Report
+46,India,Kerala,Rural,2694.74,Amazon Sale Report
+47,India,Bihar,Urban,2694.74,Amazon Sale Report
+48,India,Jammu & Kashmir,Urban,2694.74,Amazon Sale Report
+49,India,Haryana,Unknown,2694.74,Amazon Sale Report
+50,India,Maharashtra,Unknown,2694.74,Amazon Sale Report
+51,India,Andhra Pradesh,Suburban,2694.74,Amazon Sale Report
+52,India,Telangana,Unknown,2694.74,Amazon Sale Report
+53,India,Uttarakhand,Rural,2694.74,Amazon Sale Report
+54,India,Assam,Unknown,2694.74,Amazon Sale Report
+55,India,Karnataka,Suburban,2694.74,Amazon Sale Report
+56,India,Punjab,Urban,2694.74,Amazon Sale Report
+57,India,Madhya Pradesh,Suburban,2694.74,Amazon Sale Report
+58,India,Himachal Pradesh,Rural,2694.74,Amazon Sale Report
+59,India,Uttar Pradesh,Urban,2694.74,Amazon Sale Report
+60,India,Chhattisgarh,Unknown,2694.74,Amazon Sale Report
+61,India,Odisha,Unknown,2694.74,Amazon Sale Report
+62,India,West Bengal,Unknown,2694.74,Amazon Sale Report
+63,India,Arunachal Pradesh,Rural,2694.74,Amazon Sale Report
+64,India,Rajasthan,Rural,2694.74,Amazon Sale Report
+65,India,Manipur,Unknown,2694.74,Amazon Sale Report
+66,India,Jharkhand,Unknown,2694.74,Amazon Sale Report
+67,India,Goa,Unknown,2694.74,Amazon Sale Report
+68,India,Meghalaya,Suburban,2694.74,Amazon Sale Report
+69,India,Tripura,Unknown,2694.74,Amazon Sale Report
+70,India,Ladakh,Unknown,2694.74,Amazon Sale Report
+71,India,Dadra And Nagar,Rural,2694.74,Amazon Sale Report
+72,India,Delhi,Unknown,2694.74,Amazon Sale Report
+73,India,Nagaland,Rural,2694.74,Amazon Sale Report
+74,India,Sikkim,Rural,2694.74,Amazon Sale Report
+75,India,Andaman & Nicobar,Suburban,2694.74,Amazon Sale Report
+76,India,Chandigarh,Unknown,2694.74,Amazon Sale Report
+77,India,Rajshthan,Unknown,2694.74,Amazon Sale Report
+78,India,Puducherry,Unknown,2694.74,Amazon Sale Report
+79,India,Nl,Suburban,2694.74,Amazon Sale Report
+80,India,Mizoram,Suburban,2694.74,Amazon Sale Report
+81,India,New Delhi,Suburban,2694.74,Amazon Sale Report
+82,India,Punjab/Mohali/Zirakpur,Unknown,2694.74,Amazon Sale Report
+83,India,Rj,Rural,2694.74,Amazon Sale Report
+84,India,Orissa,Unknown,2694.74,Amazon Sale Report
+85,India,Lakshadweep,Unknown,2694.74,Amazon Sale Report
+86,India,Pb,Rural,2694.74,Amazon Sale Report
+87,India,Apo,Unknown,2694.74,Amazon Sale Report
+88,India,Ar,Rural,2694.74,Amazon Sale Report
+89,India,Pondicherry,Unknown,2694.74,Amazon Sale Report
+90,India,Rajsthan,Unknown,2694.74,Amazon Sale Report
+91,India,Mahārāshtra,Urban,2694.74,Diversified Ecommerce
+92,EIRE,,Unknown,,Online Retail
+93,Channel Islands,,Unknown,,Online Retail
+94,Lebanon,,Unknown,,Online Retail
+95,Czech Republic,,Unknown,,Online Retail
+96,Unspecified,,Unknown,,Online Retail
+97,USA,,Unknown,,Online Retail
+98,European Community,,Unknown,,Online Retail
+99,RSA,,Unknown,,Online Retail

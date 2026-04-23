@@ -1,0 +1,7 @@
+﻿ID_TrznaAnaliza,kategorija,indeks_priljubljenosti,povprecna_cena,popust,stopnja_konverzije,donostnost_na_izdelek,stopnja_vracil,dataset
+1,Apparel,49.96,1004.35,12.5,0.5865,71.68,10.48,Diversified Ecommerce
+2,Books,49.88,1006.56,12.53,0.586,71.69,10.48,Diversified Ecommerce
+3,Electronics,50.06,1006.56,12.5,0.5871,71.68,10.49,Diversified Ecommerce
+4,Footwear,49.96,1003.28,12.52,0.5864,71.66,10.51,Diversified Ecommerce
+5,Home Appliances,50.0,1004.84,12.54,0.5865,71.64,10.5,Diversified Ecommerce
+6,General Retail,,3.86,0.0,,,0.0,Online Retail
